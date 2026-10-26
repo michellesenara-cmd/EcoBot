@@ -6,4 +6,5 @@ An Eco Friendly Chat bot who will help to categories the organic waste, as well 
 Interface Creation - tkinter
 language - Python 
 
+This Chatbot was implemented without using any APIs. 
 
